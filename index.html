@@ -1,3 +1,4 @@
+```html
 ---
 layout: null
 title: "Antoine Bourgois"
@@ -9,193 +10,329 @@ title: "Antoine Bourgois"
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
 <meta name="description" content="Antoine Bourgois, NLP PhD student working on coreference resolution and computational analysis of French literature.">
+
 <style>
 :root {
-  --bg: #ffffff;
-  --card: #f6f8fb;
-  --border: #e1e6ee;
-  --text: #1c2430;
-  --muted: #5b6676;
-  --accent: #1f4e8c;
-  --accent-soft: #e6eef9;
+  --bg: #fff;
+  --text: #222;
+  --muted: #777;
+  --border: #e8e8e8;
+  --link: #333;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #12161c;
-    --card: #1a2029;
-    --border: #2a3340;
-    --text: #e6eaf0;
-    --muted: #9aa5b5;
-    --accent: #7fb0f0;
-    --accent-soft: #1f2e45;
-  }
+
+* {
+  box-sizing: border-box;
 }
-* { box-sizing: border-box; }
+
 body {
   margin: 0;
-  padding: 40px 20px 60px;
+  padding: 64px 24px;
   background: var(--bg);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  line-height: 1.6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
 }
-.ab { max-width: 860px; margin: 0 auto; }
-.ab a { color: var(--accent); text-decoration: none; }
-.ab a:hover { text-decoration: underline; }
+
+.ab {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: #ccc;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-color: #222;
+}
+
 .ab-hero {
   display: flex;
-  gap: 28px;
   align-items: center;
-  padding: 8px 0 28px;
+  gap: 28px;
+  padding-bottom: 32px;
   border-bottom: 1px solid var(--border);
-  flex-wrap: wrap;
 }
+
 .ab-hero img {
-  width: 160px;
-  height: 160px;
+  width: 130px;
+  height: 130px;
   object-fit: cover;
-  border-radius: 50%;
-  border: 3px solid var(--accent-soft);
-  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  border-radius: 4px;
 }
-.ab-hero h1 { margin: 0 0 4px; font-size: 2rem; letter-spacing: -0.01em; }
-.ab-role { margin: 0 0 12px; color: var(--muted); font-size: 1.02rem; }
-.ab-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-.ab-btn {
-  display: inline-block;
-  padding: 5px 12px;
-  font-size: .85rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--card);
-  color: var(--accent) !important;
-  transition: all .15s;
+
+.ab-hero h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.8px;
 }
-.ab-btn:hover { background: var(--accent-soft); border-color: var(--accent); text-decoration: none !important; }
-.ab h2 {
-  margin: 36px 0 14px;
-  font-size: 1.25rem;
-  padding-bottom: 6px;
-  border-bottom: 2px solid var(--accent);
-  display: inline-block;
+
+.ab-role {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
 }
-.ab-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.ab-tag { padding: 3px 11px; font-size: .82rem; border-radius: 6px; background: var(--accent-soft); color: var(--accent); }
+
+.ab-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 16px;
+  font-size: 13px;
+}
+
+.ab-links a {
+  text-decoration: none;
+}
+
+.ab-links a:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  margin: 38px 0 14px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.ab p {
+  margin-top: 0;
+}
+
 .ab-card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--accent);
-  border-radius: 8px;
-  padding: 16px 20px;
-  margin-bottom: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
 }
-.ab-card h3 { margin: 0 0 4px; font-size: 1.05rem; line-height: 1.35; }
-.ab-authors { margin: 0 0 4px; font-size: .95rem; }
-.ab-venue { margin: 0 0 10px; font-size: .9rem; color: var(--muted); }
-.ab-year { float: right; margin-left: 12px; font-size: .8rem; font-weight: 600; color: var(--muted); }
-.ab-footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--border); font-size: .85rem; color: var(--muted); }
+
+.ab-card:first-of-type {
+  padding-top: 4px;
+}
+
+.ab-card h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ab-authors {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.ab-venue {
+  margin: 0 0 9px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ab-year {
+  float: right;
+  margin-left: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.ab-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13px;
+}
+
+.ab-card-links a {
+  text-decoration: none;
+}
+
+.ab-card-links a:hover {
+  text-decoration: underline;
+}
+
+.ab-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.ab-tags span::before {
+  content: "· ";
+}
+
+.ab-footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
 @media (max-width: 560px) {
-  .ab-hero { justify-content: center; text-align: center; }
-  .ab-links { justify-content: center; }
+  body {
+    padding: 36px 20px;
+  }
+
+  .ab-hero {
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .ab-hero img {
+    width: 95px;
+    height: 95px;
+  }
+
+  .ab-hero h1 {
+    font-size: 1.65rem;
+  }
+
+  .ab-links {
+    gap: 8px 12px;
+  }
 }
 </style>
 </head>
+
 <body>
 <div class="ab">
+
 <header class="ab-hero">
-<img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Antoine Bourgois">
-<div>
-<h1>Antoine Bourgois</h1>
-<p class="ab-role">PhD student in Natural Language Processing<br>Lattice (CNRS, ENS-PSL, Université Sorbonne Nouvelle)</p>
-<p style="margin:0;">I work on coreference resolution and the computational analysis of French literature.</p>
-<div class="ab-links">
-<a class="ab-btn" href="https://github.com/antoine-bourgois">GitHub</a>
-<a class="ab-btn" href="https://www.linkedin.com/in/antoine-bourgois">LinkedIn</a>
-<a class="ab-btn" href="https://x.com/Antoine_Brgs">X</a>
-<a class="ab-btn" href="https://bsky.app/profile/antoine-bourgois.bsky.social">Bluesky</a>
-<a class="ab-btn" href="https://scholar.google.com/citations?user=y13Qx44AAAAJ&hl=en">Google Scholar</a>
-<a class="ab-btn" href="https://github.com/antoine-bourgois/antoine-bourgois.github.io/raw/refs/heads/main/files/CV.pdf">CV</a>
-</div>
-</div>
+  <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Antoine Bourgois">
+
+  <div>
+    <h1>Antoine Bourgois</h1>
+    <p class="ab-role">
+      PhD student in Natural Language Processing<br>
+      Lattice (CNRS, ENS-PSL, Université Sorbonne Nouvelle)
+    </p>
+
+    <p style="margin:0;">
+      I work on coreference resolution and the computational analysis of French literature.
+    </p>
+
+    <div class="ab-links">
+      <a href="https://github.com/antoine-bourgois">GitHub</a>
+      <a href="https://www.linkedin.com/in/antoine-bourgois">LinkedIn</a>
+      <a href="https://x.com/Antoine_Brgs">X</a>
+      <a href="https://bsky.app/profile/antoine-bourgois.bsky.social">Bluesky</a>
+      <a href="https://scholar.google.com/citations?user=y13Qx44AAAAJ&hl=en">Google Scholar</a>
+      <a href="https://github.com/antoine-bourgois/antoine-bourgois.github.io/raw/refs/heads/main/files/CV.pdf">CV</a>
+    </div>
+  </div>
 </header>
+
 <h2>About</h2>
-<p>My research looks at how to track characters across entire novels. Most coreference systems are built for short documents, so I build models and annotated corpora for book-length French fiction, then use the output for literary questions such as character gender and narrative structure.</p>
+
+<p>
+My research looks at how to track characters across entire novels. Most coreference systems are built for short documents, so I build models and annotated corpora for book-length French fiction, then use the output for literary questions such as character gender and narrative structure.
+</p>
+
 <div class="ab-tags">
-<span class="ab-tag">Coreference resolution</span>
-<span class="ab-tag">Computational literary studies</span>
-<span class="ab-tag">French fiction</span>
-<span class="ab-tag">Long-document NLP</span>
-<span class="ab-tag">Narrative analysis</span>
+  <span>Coreference resolution</span>
+  <span>Computational literary studies</span>
+  <span>French fiction</span>
+  <span>Long-document NLP</span>
+  <span>Narrative analysis</span>
 </div>
-  
+
 <h2>Software</h2>
+
 <div class="ab-card">
-<h3>Propp: Pattern Recognition and Ontologies for Prose Processing</h3>
-<p class="ab-venue">A Natural Language Processing framework for narrative analysis. Includes the trained French coreference pipeline, available as the open-source <code>propp_fr</code> Python library.</p>
-<a class="ab-btn" href="https://github.com/lattice-8094/propp">GitHub repository</a>
-<a class="ab-btn" href="https://lattice-8094.github.io/propp/">Documentation</a>
+  <h3>Propp: Pattern Recognition and Ontologies for Prose Processing</h3>
+  <p class="ab-venue">
+    A Natural Language Processing framework for narrative analysis. Includes the trained French coreference pipeline, available as the open-source <code>propp_fr</code> Python library.
+  </p>
+  <div class="ab-card-links">
+    <a href="https://github.com/lattice-8094/propp">GitHub repository</a>
+    <a href="https://lattice-8094.github.io/propp/">Documentation</a>
+  </div>
 </div>
 
 <h2>Publications</h2>
 
 <div class="ab-card">
-<span class="ab-year">2026</span>
-<h3>Closing the Gap at CRAC 2026: Two-Stage Adaptation for LLM-Based Multilingual Coreference Resolution</h3>
-<p class="ab-authors"><strong>Antoine Bourgois</strong>, Olga Seminck, Thierry Poibeau</p>
-<p class="ab-venue">Proceedings of the 2nd Joint Workshop on Computational Approaches to Discourse, Context and Document-Level Inferences and Computational Models of Reference, Anaphora and Coreference (CODI-CRAC 2026), San Diego, California, USA.</p>
-<a class="ab-btn" href="https://aclanthology.org/2026.codi-1.23/">Article</a>
-<!-- <a class="ab-btn" href="https://doi.org/10.18653/v1/2026.codi-1.23">DOI</a> -->
+  <span class="ab-year">2026</span>
+  <h3>Closing the Gap at CRAC 2026: Two-Stage Adaptation for LLM-Based Multilingual Coreference Resolution</h3>
+  <p class="ab-authors"><strong>Antoine Bourgois</strong>, Olga Seminck, Thierry Poibeau</p>
+  <p class="ab-venue">Proceedings of the 2nd Joint Workshop on Computational Approaches to Discourse, Context and Document-Level Inferences and Computational Models of Reference, Anaphora and Coreference (CODI-CRAC 2026), San Diego, California, USA.</p>
+  <div class="ab-card-links">
+    <a href="https://aclanthology.org/2026.codi-1.23/">Article</a>
+  </div>
 </div>
 
 <div class="ab-card">
-<span class="ab-year">2026</span>
-<h3>Toward an Ontological Representation of Fictional Characters</h3>
-<p class="ab-authors"><strong>Antoine Bourgois</strong>, Jean Barré, Olga Seminck, Thierry Poibeau</p>
-<p class="ab-venue">Journal of Computational Humanities Research, 2026, 1–15.</p>
-<a class="ab-btn" href="https://www.cambridge.org/core/product/identifier/S2977815826100256/type/journal_article">Article</a>
-<!-- <a class="ab-btn" href="https://doi.org/10.1017/chr.2026.10025">DOI</a> -->
+  <span class="ab-year">2026</span>
+  <h3>Toward an Ontological Representation of Fictional Characters</h3>
+  <p class="ab-authors"><strong>Antoine Bourgois</strong>, Jean Barré, Olga Seminck, Thierry Poibeau</p>
+  <p class="ab-venue">Journal of Computational Humanities Research, 2026, 1–15.</p>
+  <div class="ab-card-links">
+    <a href="https://www.cambridge.org/core/product/identifier/S2977815826100256/type/journal_article">Article</a>
+  </div>
 </div>
 
 <div class="ab-card">
-<span class="ab-year">2025</span>
-<h3>Modeling the Construction of a Literary Archetype: The Case of the Detective Figure in French Literature</h3>
-<p class="ab-authors">Jean Barré, Olga Seminck, <strong>Antoine Bourgois</strong>, Thierry Poibeau</p>
-<p class="ab-venue">Anthology of Computers and the Humanities, Vol. 3, 2025, pp. 983–999.</p>
-<a class="ab-btn" href="https://anthology.ach.org/volumes/vol0003/modeling-construction-of-literary-archetype-case/">Article</a>
-<!-- <a class="ab-btn" href="https://doi.org/10.63744/SMbYIWcHZj87">DOI</a> -->
+  <span class="ab-year">2025</span>
+  <h3>Modeling the Construction of a Literary Archetype: The Case of the Detective Figure in French Literature</h3>
+  <p class="ab-authors">Jean Barré, Olga Seminck, <strong>Antoine Bourgois</strong>, Thierry Poibeau</p>
+  <p class="ab-venue">Anthology of Computers and the Humanities, Vol. 3, 2025, pp. 983–999.</p>
+  <div class="ab-card-links">
+    <a href="https://anthology.ach.org/volumes/vol0003/modeling-construction-of-literary-archetype-case/">Article</a>
+  </div>
 </div>
-  
+
 <div class="ab-card">
-<span class="ab-year">2025</span>
-<h3>The Elephant in the Coreference Room: Resolving Coreference in Full-Length French Fiction Works</h3>
-<p class="ab-authors"><strong>Antoine Bourgois</strong> and Thierry Poibeau</p>
-<p class="ab-venue">Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025), EMNLP 2025, Suzhou, China.</p>
-<a class="ab-btn" href="articles/2025_CRAC_CoreferenceInFrenchNovels.pdf">PDF</a>
-<a class="ab-btn" href="https://arxiv.org/abs/2510.15594">arXiv</a>
-<a class="ab-btn" href="https://hal.science/hal-05319970">HAL</a>
-<a class="ab-btn" href="articles/2025_CRAC_CoreferenceInFrenchNovels_poster.pdf">Poster</a>
+  <span class="ab-year">2025</span>
+  <h3>The Elephant in the Coreference Room: Resolving Coreference in Full-Length French Fiction Works</h3>
+  <p class="ab-authors"><strong>Antoine Bourgois</strong> and Thierry Poibeau</p>
+  <p class="ab-venue">Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025), EMNLP 2025, Suzhou, China.</p>
+  <div class="ab-card-links">
+    <a href="articles/2025_CRAC_CoreferenceInFrenchNovels.pdf">PDF</a>
+    <a href="https://arxiv.org/abs/2510.15594">arXiv</a>
+    <a href="https://hal.science/hal-05319970">HAL</a>
+    <a href="articles/2025_CRAC_CoreferenceInFrenchNovels_poster.pdf">Poster</a>
+  </div>
 </div>
-  
+
 <div class="ab-card">
-<span class="ab-year">2025</span>
-<h3>GLaRef@CRAC2025: Should We Transform Coreference Resolution into a Text Generation Task?</h3>
-<p class="ab-authors">Olga Seminck, <strong>Antoine Bourgois</strong>, Yoann Dupont, Mathieu Dehouck, Marine Delaborde</p>
-<p class="ab-venue">Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025), EMNLP 2025, Suzhou, China.</p>
-<a class="ab-btn" href="articles/2025_CRAC_SharedTask.pdf">PDF</a>
-<a class="ab-btn" href="articles/EMNLP_CRAC_2025_with-UWB.pdf">Presentation</a>
-<a class="ab-btn" href="articles/2025_CRAC_SharedTask_Slides.pdf">Slides</a>
+  <span class="ab-year">2025</span>
+  <h3>GLaRef@CRAC2025: Should We Transform Coreference Resolution into a Text Generation Task?</h3>
+  <p class="ab-authors">Olga Seminck, <strong>Antoine Bourgois</strong>, Yoann Dupont, Mathieu Dehouck, Marine Delaborde</p>
+  <p class="ab-venue">Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025), EMNLP 2025, Suzhou, China.</p>
+  <div class="ab-card-links">
+    <a href="articles/2025_CRAC_SharedTask.pdf">PDF</a>
+    <a href="articles/EMNLP_CRAC_2025_with-UWB.pdf">Presentation</a>
+    <a href="articles/2025_CRAC_SharedTask_Slides.pdf">Slides</a>
+  </div>
 </div>
-  
+
 <h2>Talks</h2>
+
 <div class="ab-card">
-<span class="ab-year">2025</span>
-<h3>BookNLP-fr : Chaîne d'analyse computationnelle des œuvres de fiction française</h3>
-<p class="ab-venue">Séminaire « Interprétations artificielles », CSLF et MSH Mondes, 20 mars 2025.</p>
-</div>
-<h2>Contact</h2>
-<p>antoine [dot] bourgois [at] protonmail [dot] com</p>
-<div class="ab-footer">Lattice, Montrouge, France</div>
+  <span class="ab-year">2025</span>
+  <h3>BookNLP-fr : Chaîne d'analyse computationnelle des œuvres de fiction française</h3>
+  <p class="ab-venue">Séminaire « Interprétations artificielles », CSLF et MSH Mondes, 20 mars 2025.</p>
 </div>
 
+<h2>Contact</h2>
+
+<p>antoine [dot] bourgois [at] protonmail [dot] com</p>
+
+<div class="ab-footer">
+  Lattice, Montrouge, France
+</div>
+
+</div>
 </body>
 </html>
+```
